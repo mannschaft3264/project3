@@ -1,0 +1,93 @@
+.TravelPostEdit {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 0 80px;
+}
+
+.TravelPostEdit .back_button {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #555;
+    text-decoration: none;
+}
+
+.TravelPostEdit .form_group {
+    margin-bottom: 25px;
+}
+
+.TravelPostEdit label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.TravelPostEdit input,
+.TravelPostEdit textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.TravelPostEdit h1 {
+    margin-bottom: 30px;
+}
+
+.form_group {
+    margin-bottom: 25px;
+}
+
+.form_group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form_group input,
+.form_group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form_group textarea {
+    resize: vertical;
+}
+
+.button_group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.TravelPostEdit .button_group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.TravelPostEdit .cancel_button,
+.TravelPostEdit .submit_button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.TravelPostEdit .cancel_button {
+    background: #eee;
+    color: #333;
+}
+
+.TravelPostEdit .submit_button {
+    background: #333;
+    color: white;
+}

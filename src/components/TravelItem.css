@@ -1,0 +1,60 @@
+.TravelItem {
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.TravelItem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.TravelItem a {
+    display: block;
+    padding: 20px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.TravelItem h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.TravelItem p {
+    margin: 0;
+    color: #777;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.TravelItem img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.travel_info {
+    padding: 18px;
+}
+
+.travel_category {
+    margin-bottom: 7px;
+    color: #888;
+    font-size: 16px;
+}
+
+.travel_info h3 {
+    margin: 5px 0 8px;
+    font-size: 25px;
+}
+
+.travel_info p {
+    margin: 0;
+    color: #777;
+    font-size: 18px;
+    line-height: 1.5;
+}
